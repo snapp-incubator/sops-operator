@@ -9,13 +9,13 @@ require (
 	github.com/go-passwd/validator v0.0.0-20260318170815-401bc6bbbc9a
 	github.com/goware/prefixer v0.0.0-20160118172347-395022866408
 	github.com/mitchellh/go-wordwrap v1.0.1
-	github.com/onsi/ginkgo/v2 v2.33.1
+	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 	github.com/sirupsen/logrus v1.10.2
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
-	sigs.k8s.io/controller-runtime v0.25.2
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
+	k8s.io/client-go v0.37.3
+	sigs.k8s.io/controller-runtime v0.25.3
 )
 
 require (
